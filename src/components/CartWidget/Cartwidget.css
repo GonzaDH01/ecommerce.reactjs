@@ -1,0 +1,16 @@
+.cart-widget {
+    position: relative;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    margin: 0 10px;
+}
+
+.cart-icon {
+    width: 35px;
+    height: auto;
+}
+p{
+    color: black;
+    font-weight: bold;
+}
